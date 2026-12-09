@@ -4,11 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Library</title>
-    <link rel="stylesheet" href="style.css" ></link>
+    <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
-    <h1 class="pageTitle">Books</h1>
     <div class="bookContainer"></div>
+    
+    <form action="spawnAllBooks" method="post">
+        <div>    
+            <label for="title">Title</label>
+            <input type="text" id="title">
+        </div>
+        <div>
+            <label for="author">Author</label>
+            <input type="text" id="author">
+        </div>
+        <div>
+            <label for="pages">Pages</label>
+            <input type="text" id="pages">
+        </div>
+        <button>Add Book</button>
+    </form>
+
 </body>
 </html>

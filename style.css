@@ -1,6 +1,12 @@
+@font-face{
+    font-family: my-cool-font;
+    src: url(/fonts/FriggCafe-Regular.woff2);
+}
+
 *{
     text-align: center;
     margin: 0 auto;
+    font-family: 'my-cool-font', sans-serif;
 }
 
 body{
@@ -9,6 +15,51 @@ body{
 
 h1{
     text-shadow: 2px 2px rgba(0, 0, 0, 0.377);
+}
+
+form{
+    width: 18%;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    background-color: rgb(199, 162, 107);
+    padding: 10px;
+
+    box-shadow: 10px 10px 10px rgb(110, 70, 37);
+
+    border: 2px rgb(148, 89, 0) solid;
+    margin-top: 100px;
+}
+
+form > div{
+    display: flex;
+    flex-direction: row;
+    font-size: 1.2rem;
+    align-items: center;
+    width: 100%;
+}
+
+form > div > input{
+    padding: 10px;
+    font-size: 1.2rem;
+
+    margin: 0;
+    background-color: rgb(216, 176, 126);
+    border: 2px rgb(233, 192, 138) solid;
+}
+
+form > div > label{
+    
+}
+
+form > button{
+    padding: 20px;
+    background-color: rgb(146, 104, 48);
+    color: rgb(224, 200, 155);
+    font-size: 1.2rem;
+    border: 2px rgb(148, 89, 0) solid;
 }
 
 .pageTitle{

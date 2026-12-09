@@ -39,7 +39,6 @@ function spawnAllBooks() {
   }); 
 }
 
-
 // Test data
 let lotro = new Book(crypto.randomUUID(), "Lord of the Rings", "JRR Tolkien", 588);
 let bamse = new Book(crypto.randomUUID(), "Bamse", "Svensk Författare", 78);
@@ -47,4 +46,4 @@ let bamse = new Book(crypto.randomUUID(), "Bamse", "Svensk Författare", 78);
 myLibrary.push(lotro);
 myLibrary.push(bamse);
 
-spawnAllBooks();
+// spawnAllBooks();
