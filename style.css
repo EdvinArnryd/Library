@@ -30,7 +30,7 @@ form{
     box-shadow: 10px 10px 10px rgb(110, 70, 37);
 
     border: 2px rgb(148, 89, 0) solid;
-    margin-top: 100px;
+    margin-top: 40px;
 }
 
 form > div{
@@ -67,15 +67,27 @@ form > button{
 }
 
 .bookContainer{
+    width: 600px;
+    height: 600px;
+    background-color: rgb(148, 99, 66);
+
     display: flex;
     flex-direction: column;
+    flex-wrap: wrap;
     width: 600px;
+
+    margin-top: 40px;
+    margin-bottom: 40px;
+
+    box-shadow: 10px 10px 10px rgb(110, 70, 37);
 }
 
 .card{
     background-color: rgb(202, 120, 73);
     margin: 10px;
     padding: 50px;
+    width: 30%;
+    height: 40%;
     border-radius: 20px 0px 0px 20px;
     border: rgb(255, 159, 70) solid 2px;
     box-shadow: 5px 5px rgba(39, 2, 2, 0.452), 10px 10px rgba(39, 2, 2, 0.452), 15px 15px rgba(39, 2, 2, 0.452), 20px 20px rgba(39, 2, 2, 0.452);
