@@ -1,4 +1,4 @@
-const bookContainer = document.querySelector(".bookContainer");
+const bookContainer = document.querySelector(".shelves");
 
 const myLibrary = [];
 
@@ -16,9 +16,9 @@ function addBookToLibrary(title, author, pages) {
 
 function createBookElement(title, author, pages) {
   let card = document.createElement("div");
-  let textTitle = document.createElement("h1");
-  let textAuthor = document.createElement("h3");
-  let textPages = document.createElement("h3");
+  let textTitle = document.createElement("p");
+  let textAuthor = document.createElement("p");
+  let textPages = document.createElement("p");
 
   card.className = "card";
 
@@ -29,6 +29,8 @@ function createBookElement(title, author, pages) {
   card.appendChild(textTitle);
   card.appendChild(textAuthor);
   card.appendChild(textPages);
+
+  card.className = "book";
 
   bookContainer.appendChild(card);
 }
@@ -46,4 +48,10 @@ let bamse = new Book(crypto.randomUUID(), "Bamse", "Svensk Författare", 78);
 myLibrary.push(lotro);
 myLibrary.push(bamse);
 
-// spawnAllBooks();
+
+for(let i = 0; i < 7; i++)
+{
+  addBookToLibrary("Bamse", "Kungen", "198");
+}
+
+spawnAllBooks();

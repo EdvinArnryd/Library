@@ -62,9 +62,14 @@ body{
     grid-row: 2/3;
     grid-column: 2/3;
 
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    justify-content: center;
+    align-items: center;
     gap: 20px;
+    row-gap: black;
+    padding: 20px;
 }
 
 .shelf{
@@ -89,7 +94,7 @@ body{
 
 .book{
     height: 90%;
-    width: 80px;
+    width: 100%;
     background-color: rgb(78, 112, 78);
 
     display: flex;
@@ -103,12 +108,22 @@ body{
     border-color: rgb(190, 111, 61);
     border-style: solid;
     border-width: 2px;
-    border-bottom: 0;
+
+    font-size: 1.7rem;
+    font-weight: 600;
+    color: rgb(240, 183, 79);
+
+    box-shadow: 5px 5px 10px rgb(0, 0, 0);
+}
+
+.book p {
+    margin: 5px;
 }
 
 
 .book:hover{
-    background-color: rgba(255, 255, 255, 0.459);
+    background-color: rgba(255, 174, 0, 0.459);
+    margin-bottom: 10px;
 }
 
 .right{
