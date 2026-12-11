@@ -64,13 +64,14 @@ body{
 
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 20px;
 }
 
 .shelf{
     display:flex;
     flex-direction: row;
     justify-content: center;
+    align-items: flex-end;
 
     background-color: rgb(102, 84, 79);
     height: 100%;
@@ -78,7 +79,7 @@ body{
     padding-left: 10px;
     padding-top: 10px;
     padding-right: 10px;
-    gap: 10px;
+    gap: 50px;
 }
 
 @keyframes hoverBook{
@@ -87,10 +88,9 @@ body{
 }
 
 .book{
-    height: 100%;
+    height: 90%;
     width: 80px;
     background-color: rgb(78, 112, 78);
-    border-radius: 10px 10px 0 0;
 
     display: flex;
     flex-direction: column;
@@ -98,6 +98,12 @@ body{
     justify-content: center;
 
     transition-duration: 0.5s;
+
+    border-radius: 10px 10px 0 0;
+    border-color: rgb(190, 111, 61);
+    border-style: solid;
+    border-width: 2px;
+    border-bottom: 0;
 }
 
 
