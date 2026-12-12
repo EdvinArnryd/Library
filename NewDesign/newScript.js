@@ -14,11 +14,14 @@ function addBookToLibrary(title, author, pages) {
   myLibrary.push(newBook);
 }
 
-function createBookElement(title, author, pages) {
+function createBookElement(id, title, author, pages) {
   let card = document.createElement("div");
   let textTitle = document.createElement("p");
   let textAuthor = document.createElement("p");
   let textPages = document.createElement("p");
+  let removeButton = document.createElement("button");
+
+  removeButton.textContent = "Remove";
 
   card.className = "card";
 
@@ -29,15 +32,17 @@ function createBookElement(title, author, pages) {
   card.appendChild(textTitle);
   card.appendChild(textAuthor);
   card.appendChild(textPages);
+  card.appendChild(removeButton);
 
   card.className = "book";
+  card.setAttribute("data-id", id)
 
   bookContainer.appendChild(card);
 }
 
-function spawnAllBooks() {
+function renderAllBooks() {
   myLibrary.forEach((book) => {
-    createBookElement(book.title, book.author, book.pages);
+    createBookElement(book.id, book.title, book.author, book.pages);
   }); 
 }
 
@@ -54,4 +59,4 @@ for(let i = 0; i < 7; i++)
   addBookToLibrary("Bamse", "Kungen", "198");
 }
 
-spawnAllBooks();
+renderAllBooks();

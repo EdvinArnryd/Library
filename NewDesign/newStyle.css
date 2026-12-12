@@ -109,7 +109,7 @@ body{
     border-style: solid;
     border-width: 2px;
 
-    font-size: 1.7rem;
+    font-size: 1.5rem;
     font-weight: 600;
     color: rgb(240, 183, 79);
 
@@ -118,6 +118,20 @@ body{
 
 .book p {
     margin: 5px;
+}
+
+.book button{
+    border-radius: 10px;
+    padding:10px;
+    border: none;
+    font-size: 1.2rem;
+    background-color: rgb(187, 92, 92);
+
+    transition-duration: 0.3s;
+}
+
+.book button:hover{
+    background-color: rgb(105, 52, 52);
 }
 
 
