@@ -1,6 +1,6 @@
 const bookContainer = document.querySelector(".shelves");
 
-const myLibrary = [];
+let myLibrary = [];
 
 function Book(id, title, author, pages) {
     this.id = id;
@@ -14,6 +14,22 @@ function addBookToLibrary(title, author, pages) {
   myLibrary.push(newBook);
 }
 
+function renderAllBooks() {
+  myLibrary.forEach((book) => {
+    createBookElement(book.id, book.title, book.author, book.pages);
+  }); 
+}
+
+function removeBook(id){
+  let filtered = myLibrary.filter(book => book.id !== id)
+  myLibrary = filtered;
+
+  const cardToRemove = document.querySelector(`[data-id="${id}"]`);
+  cardToRemove.remove();
+
+  console.log(myLibrary);
+}
+
 function createBookElement(id, title, author, pages) {
   let card = document.createElement("div");
   let textTitle = document.createElement("p");
@@ -22,6 +38,9 @@ function createBookElement(id, title, author, pages) {
   let removeButton = document.createElement("button");
 
   removeButton.textContent = "Remove";
+  removeButton.addEventListener("click", () => {
+    removeBook(id);
+  });
 
   card.className = "card";
 
@@ -40,23 +59,20 @@ function createBookElement(id, title, author, pages) {
   bookContainer.appendChild(card);
 }
 
-function renderAllBooks() {
-  myLibrary.forEach((book) => {
-    createBookElement(book.id, book.title, book.author, book.pages);
-  }); 
-}
 
 // Test data
 let lotro = new Book(crypto.randomUUID(), "Lord of the Rings", "JRR Tolkien", 588);
 let bamse = new Book(crypto.randomUUID(), "Bamse", "Svensk Författare", 78);
+let snövit = new Book(crypto.randomUUID(), "Snövit", "Disney", 112);
 
+myLibrary.push(snövit);
 myLibrary.push(lotro);
 myLibrary.push(bamse);
 
 
-for(let i = 0; i < 7; i++)
+for(let i = 0; i < 3; i++)
 {
-  addBookToLibrary("Bamse", "Kungen", "198");
+  addBookToLibrary("Djungelboken", "Kungen", "198");
 }
 
 renderAllBooks();
