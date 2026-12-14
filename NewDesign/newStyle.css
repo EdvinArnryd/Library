@@ -12,12 +12,31 @@ body{
     background-color: antiquewhite;
 }
 
+form{
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+
+    align-items: center;
+}
+
+form div > div{
+    display: flex;
+    flex-direction: column;
+}
+
+form button {
+    margin: 10px;
+    width: 20%;
+}
+
 .container{
     background-color: rgb(80, 66, 62);
     margin: 0 auto;
-    margin-top: 180px;
+    margin-top: 20px;
     width: 60%;
-    height: 800px;
+    height: 700px;
     display: grid;
     grid-template-rows: 1fr 14fr 1fr;
     grid-template-columns: 1fr 7fr 1fr;
@@ -122,9 +141,9 @@ body{
 
 .book button{
     border-radius: 10px;
-    padding:10px;
+    padding:6px;
     border: none;
-    font-size: 1.2rem;
+    font-size: 1rem;
     background-color: rgb(187, 92, 92);
 
     transition-duration: 0.3s;

@@ -1,4 +1,9 @@
 const bookContainer = document.querySelector(".shelves");
+const submitButton = document.querySelector(".submit-button");
+
+const title = document.querySelector(".bookTitle");
+const author = document.querySelector(".author");
+const pages = document.querySelector(".pages");
 
 let myLibrary = [];
 
@@ -10,8 +15,11 @@ function Book(id, title, author, pages) {
 }
 
 function addBookToLibrary(title, author, pages) {
-  let newBook = new Book(crypto.randomUUID(), title, author, pages);
+  let id = crypto.randomUUID();
+  let newBook = new Book(id, title, author, pages);
   myLibrary.push(newBook);
+
+  createBookElement(id, title, author, pages);
 }
 
 function renderAllBooks() {
@@ -59,6 +67,13 @@ function createBookElement(id, title, author, pages) {
   bookContainer.appendChild(card);
 }
 
+function addBookFromForm(event){
+  event.preventDefault();
+
+  addBookToLibrary(title.value, author.value, pages.value);
+
+  console.log(title.value, author.value, pages.value)
+}
 
 // Test data
 let lotro = new Book(crypto.randomUUID(), "Lord of the Rings", "JRR Tolkien", 588);
@@ -70,9 +85,6 @@ myLibrary.push(lotro);
 myLibrary.push(bamse);
 
 
-for(let i = 0; i < 3; i++)
-{
-  addBookToLibrary("Djungelboken", "Kungen", "198");
-}
-
 renderAllBooks();
+
+submitButton.addEventListener("click", addBookFromForm);
